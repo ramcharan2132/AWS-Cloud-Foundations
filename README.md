@@ -14,6 +14,9 @@ Developed foundational knowledge of cloud computing and Amazon Web Services.
 ### 🏆 Certificate
 [View My Digital Badge](https://www.credly.com/go/RJr8on6t)
 
+### 📄 Certificate Preview
+
+![AWS Cloud Foundations Certificate](AWS-Cloud-Foundations-Certificate.pdf)
 ### 👨‍💻 About Me
 I'm a Computer Science student interested in Cloud Computing, AWS, and Software Development.
 
